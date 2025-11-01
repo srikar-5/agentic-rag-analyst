@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+chromadb
+langchain
+langchain-google-genai
+tavily-python
+sentence-transformers
+pydantic

@@ -1,0 +1,7 @@
+PROJECT PHOENIX - CONFIDENTIAL
+Project Phoenix is an internal initiative focused on 
+leveraging generative AI to optimize customer support 
+workflows. The project started in Q3 and aims to reduce
+ticket resolution time by 30%. Key stakeholders include 
+the Customer Experience and a dedicated AI development 
+team. All project documentation is considered confidential.
